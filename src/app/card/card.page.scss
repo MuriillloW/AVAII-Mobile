@@ -1,0 +1,69 @@
+/* Cartão principal */
+.cartao {
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(75, 1, 121, 0.312);
+  padding: 16px;
+  background-color: rgba(45, 1, 65, 0.359);
+  margin-top: 60px;
+}
+
+
+/* Título do cartão */
+.titulo {
+  font-weight: bold;
+  font-size: 25px;
+  color: #7b5fff; /* roxo principal */
+  margin-bottom: 12px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Container da foto */
+.foto-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+/* Estilo do avatar/foto */
+.foto_card {
+  width: 120px;
+  height: 120px;
+  border: 3px solid rgb(123, 95, 255); /* borda roxa */
+  border-radius: 50%;
+}
+
+/* Dados do usuário (nome, curso, etc.) */
+.dados h2 {
+  margin: 8px 0 4px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #7a03cf; /* tom mais escuro de roxo */
+}
+
+.dados h3 {
+  margin: 8px 0 4px;
+  color: #989797; /* tom mais escuro de roxo */
+}
+
+/* Container de página com padding e fundo degradê roxo */
+.page-container {
+  padding: 16px;
+  background: linear-gradient(to bottom right, #f3e8ff, #e0c3fc); /* degradê lilás/roxo claro */
+  min-height: 100%;
+}
+
+ion-button {
+  --background: rgb(123, 95, 255);
+  --expand: block;
+  --font-size: 20px;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  font-size: large;
+}
+
+.text-s {
+    color: #b5b3b3;
+    font-size: 15px;
+  }

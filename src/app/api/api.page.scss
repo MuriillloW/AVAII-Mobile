@@ -1,0 +1,40 @@
+ion-button {
+  --background: rgb(123, 95, 255);
+  --expand: block;
+  --font-size: 20px;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  font-size: large;
+}
+
+.botão-header {
+  --color: white;
+  margin-left: 15px;
+}
+
+.botão-card {
+  --background: transparent;
+}
+
+.item-container {
+  --background: transparent;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.button-cep {
+  font-size: 30px;
+}
+
+.cep-container {
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(75, 1, 121, 0.312);
+  padding: 16px;
+  background-color: rgba(45, 1, 65, 0.359);
+  margin-top: 60px;
+  font-size: 20px;
+}

@@ -1,0 +1,28 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="tt-toolbar">
+      <h1>INÍCIO</h1>
+    </ion-title>
+
+    <ion-button class="botão-header" slot="end" (click)="showPageCard()">
+      <ion-avatar>
+       <img alt="Silhouette of a person's head" src="assets/foto.jpeg" />
+      </ion-avatar>
+    </ion-button>
+      
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  
+  <div id="container">
+    <h1>Consulte seu CEP</h1>
+  </div>
+
+</ion-content>
+
+<ion-content>
+  <div id="button-container">
+    <ion-button class="botão" expand="block" (click)="showPageAPI()" >Consultar</ion-button>
+  </div>
+</ion-content>

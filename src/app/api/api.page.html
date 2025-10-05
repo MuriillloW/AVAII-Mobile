@@ -1,0 +1,36 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-button class="botão-header" slot="start" (click)="showPageHome()">
+      Home
+    </ion-button>
+
+    <ion-title>Consultar CEP</ion-title>
+    
+    <ion-button class="botão-card" slot="end" (click)="showPageCard()">
+      <ion-avatar>
+        <img src="assets/foto.jpeg"/>
+      </ion-avatar>
+    </ion-button>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item class="item-container">
+    <ion-label position="floating">Digite o CEP</ion-label>
+    <ion-input type="text" [(ngModel)]="cep" (ionInput)="resetResponse()"></ion-input>
+  </ion-item>
+  <ion-button expand="full" class="button-cep" (click)="consultarCep()">Consultar</ion-button>
+
+  <div *ngIf="dados" class="cep-container">
+    <h2>Dados do CEP</h2>
+    <p><strong>Logradouro:</strong> {{ dados.logradouro }}</p>
+    <p><strong>Bairro:</strong> {{ dados.bairro }}</p>
+    <p><strong>Cidade:</strong> {{ dados.localidade }}</p>
+    <p><strong>Estado:</strong> {{ dados.uf }}</p>
+  </div>
+
+  <div *ngIf="errorMessage" style="color: red;">
+    {{ errorMessage }}
+  </div>
+</ion-content>
